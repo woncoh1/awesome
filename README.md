@@ -1,7 +1,9 @@
 # Awesome Tools
+
 > List of personal favorites
 
 ## Software
+
 - [DuckDB](https://duckdb.org/)
 - [Parquet](https://parquet.apache.org/)
 - [Lance](https://lance.org/)
@@ -10,11 +12,7 @@
 - [QuestDB](https://questdb.com/)
 - [aiohttp](https://docs.aiohttp.org/en/stable/)
 - [uv, ruff, ty](https://astral.sh/)
-- [Bend](https://bend-lang.com/)
-- [Bend Unofficial](https://bend2.dev/)
-- [Elixir](https://elixir-lang.org/)
 - [Nx](https://github.com/elixir-nx)
-- [Rust](https://rust-lang.org/)
 - [Bevy](https://bevy.org/)
 - [Burn](https://burn.dev/)
 - [Apache Iggy](https://iggy.apache.org/)
@@ -26,3 +24,16 @@
 - [Quarto](https://quarto.org/)
 - [draw.io](https://app.diagrams.net/)
 - [BioRender](https://biorender.com/)
+
+### Programming Language
+
+- [Rust](https://rust-lang.org/)
+- [Elixir](https://elixir-lang.org/)
+- [Bend](https://bend-lang.com/)
+- [Bend Unofficial](https://bend2.dev/)
+
+### Text Editors & IDE
+
+- [Neovim](https://neovim.io/)
+- [VSCodium](https://vscodium.com/)
+- [Positron](https://positron.posit.co/)
