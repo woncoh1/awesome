@@ -31,6 +31,7 @@
 - [Elixir](https://elixir-lang.org/)
 - [Bend](https://bend-lang.com/)
 - [Bend Unofficial](https://bend2.dev/)
+- [CodeSpeak](https://codespeak.dev/)
 
 ### Text Editors & IDE
 
